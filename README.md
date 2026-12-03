@@ -20,24 +20,6 @@ Repositório com o script de apuração e análise estatística utilizado no Tra
 
 ---
 
-## Como executar
-
-1. Instale as dependências em Python 3:
-   ```bash
-   pip install openpyxl scipy numpy
-   ```
-
-2. Execute o script informando as planilhas de entrada do estudo:
-   ```bash
-   python analises_estatisticas.py \
-     --recorrecao "Notas_Recorrecao_Estudo.xlsx" \
-     --etapa1 "Respostas — Exercício Patinete (Etapa 1).xlsx" \
-     --saida relatorio_estatistico.md
-   ```
-   *(O parâmetro `--saida` é opcional; sem ele, o relatório é impresso diretamente no terminal.)*
-
----
-
 ## Privacidade e anonimato dos participantes
 
 As planilhas brutas (`.xlsx`) utilizadas como entrada **não são disponibilizadas neste repositório público** para preservar o sigilo e o anonimato dos estudantes voluntários, conforme o termo de consentimento aplicado na coleta de dados. No script, todos os registros de referência são tratados exclusivamente por códigos anonimizados (`A01`–`A12` e `B01`–`B12`), mantendo-se a exclusão do participante que não autorizou o uso de seus dados (`B07`).
